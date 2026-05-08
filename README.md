@@ -6,6 +6,7 @@ Check Python version:
 python3 --version
 ```
 3. Install uv
+   
 macOS / Linux:
 ``` bash
 curl -LsSf https://astral.sh/uv/install.sh | sh
